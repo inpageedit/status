@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 278,
-    "timeDay": 281,
-    "timeWeek": 258,
+    "timeDay": 241,
+    "timeWeek": 209,
     "timeMonth": 278,
-    "timeYear": 273,
+    "timeYear": 272,
     "dailyMinutesDown": {}
   },
   {
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 231,
-    "timeDay": 382,
-    "timeWeek": 267,
-    "timeMonth": 224,
-    "timeYear": 230,
+    "timeDay": 420,
+    "timeWeek": 273,
+    "timeMonth": 233,
+    "timeYear": 229,
     "dailyMinutesDown": {
       "2025-12-29": 28
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 2027,
-    "timeDay": 2091,
-    "timeWeek": 1856,
-    "timeMonth": 2354,
-    "timeYear": 2421,
+    "time": 2034,
+    "timeDay": 3477,
+    "timeWeek": 1978,
+    "timeMonth": 2427,
+    "timeYear": 2426,
     "dailyMinutesDown": {
       "2026-04-10": 58
     }
@@ -63,16 +63,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/analytics.ipe.wiki.ico",
     "slug": "analytics-api-v6",
     "status": "up",
-    "uptime": "99.96%",
+    "uptime": "99.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 442,
-    "timeDay": 467,
-    "timeWeek": 509,
-    "timeMonth": 563,
-    "timeYear": 455,
+    "timeDay": 626,
+    "timeWeek": 505,
+    "timeMonth": 559,
+    "timeYear": 456,
     "dailyMinutesDown": {
       "2026-04-10": 56
     }
