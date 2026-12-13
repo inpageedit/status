@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 277,
-    "timeDay": 170,
-    "timeWeek": 184,
-    "timeMonth": 255,
+    "timeDay": 195,
+    "timeWeek": 191,
+    "timeMonth": 247,
     "timeYear": 271,
     "dailyMinutesDown": {}
   },
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 229,
-    "timeDay": 146,
-    "timeWeek": 127,
-    "timeMonth": 216,
+    "timeDay": 127,
+    "timeWeek": 112,
+    "timeMonth": 207,
     "timeYear": 226,
     "dailyMinutesDown": {
       "2025-12-29": 28
@@ -43,16 +43,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/analytics.ipe.wiki.ico",
     "slug": "analytics-dashboard",
     "status": "up",
-    "uptime": "95.48%",
+    "uptime": "95.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 2084,
-    "timeDay": 2178,
-    "timeWeek": 2558,
-    "timeMonth": 2485,
-    "timeYear": 2450,
+    "time": 2089,
+    "timeDay": 2493,
+    "timeWeek": 2570,
+    "timeMonth": 2463,
+    "timeYear": 2453,
     "dailyMinutesDown": {
       "2026-04-10": 58
     }
@@ -69,10 +69,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 444,
-    "timeDay": 471,
-    "timeWeek": 503,
-    "timeMonth": 523,
-    "timeYear": 462,
+    "timeDay": 574,
+    "timeWeek": 500,
+    "timeMonth": 524,
+    "timeYear": 463,
     "dailyMinutesDown": {
       "2026-04-10": 56
     }
